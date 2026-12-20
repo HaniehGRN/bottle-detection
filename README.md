@@ -99,7 +99,3 @@ The following correlogram provides insight into the distribution and correlation
 </table>
 
 ---
-
-## 📄 License
-
-This project is licensed under the MIT License. See the LICENSE file for details.
